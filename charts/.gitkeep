@@ -1,0 +1,5 @@
+# Place vendored (offline) Helm charts here, e.g. the CNI chart and any
+# application charts. Keep them version-pinned so the air-gap bundle is
+# reproducible. Example:
+#   charts/calico-v3.27.3.tgz
+#   charts/my-app-1.4.2.tgz

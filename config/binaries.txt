@@ -1,0 +1,11 @@
+# Binaries to download on the connected host for transfer to the air gap.
+# Format: name|url|sha256(optional)
+# Pin versions to match config/images.txt.
+
+kubeadm|https://dl.k8s.io/release/v1.29.4/bin/linux/amd64/kubeadm|
+kubelet|https://dl.k8s.io/release/v1.29.4/bin/linux/amd64/kubelet|
+kubectl|https://dl.k8s.io/release/v1.29.4/bin/linux/amd64/kubectl|
+helm|https://get.helm.sh/helm-v3.14.4-linux-amd64.tar.gz|
+containerd|https://github.com/containerd/containerd/releases/download/v1.7.16/containerd-1.7.16-linux-amd64.tar.gz|
+runc|https://github.com/opencontainers/runc/releases/download/v1.1.12/runc.amd64|
+cni-plugins|https://github.com/containernetworking/plugins/releases/download/v1.4.1/cni-plugins-linux-amd64-v1.4.1.tgz|

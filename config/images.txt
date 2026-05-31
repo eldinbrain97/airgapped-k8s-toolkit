@@ -1,0 +1,20 @@
+# Container images to mirror into the air-gapped registry.
+# One image per line. Pin tags/digests for reproducibility.
+# Edit per Kubernetes release — `kubeadm config images list` is a good source.
+
+# --- Kubernetes core (example for v1.29) ---
+registry.k8s.io/kube-apiserver:v1.29.4
+registry.k8s.io/kube-controller-manager:v1.29.4
+registry.k8s.io/kube-scheduler:v1.29.4
+registry.k8s.io/kube-proxy:v1.29.4
+registry.k8s.io/pause:3.9
+registry.k8s.io/etcd:3.5.12-0
+registry.k8s.io/coredns/coredns:v1.11.1
+
+# --- CNI (example: Calico) ---
+docker.io/calico/cni:v3.27.3
+docker.io/calico/node:v3.27.3
+docker.io/calico/kube-controllers:v3.27.3
+
+# --- Add application/workload images below ---
+# myorg/my-app:1.4.2

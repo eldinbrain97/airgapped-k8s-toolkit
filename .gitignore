@@ -1,0 +1,16 @@
+# Build / transfer artifacts — never commit large binaries or images
+bundle/
+*.tar
+*.tar.gz
+*.sha256
+
+# Secrets
+*.key
+*.pem
+secrets/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
